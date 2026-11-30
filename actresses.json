@@ -1,5 +1,26 @@
 [
   {
+    "actressId": "jinguji_nao",
+    "name": "神宮寺ナオ",
+    "kana": "じんぐうじなお",
+    "cup": "E",
+    "debutDate": "2017年10月13日",
+    "birthday": "1997年2月15日",
+    "birthplace": "神奈川県",
+    "bloodType": "B型",
+    "threeSize": "T160 / B86 / W61 / H88",
+    "height": 160,
+    "bust": 86,
+    "hip": 88,
+    "status": "現役",
+    "hobby": "BL鑑賞",
+    "isNew": false,
+    "imgUrl": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/11/jinguji_nao-profile.webp",
+    "pageUrl": "https://wpmesucolle.wpx.jp/jinguji_nao/",
+    "badge": "",
+    "badgeColor": ""
+  },
+  {
     "actressId": "ishihara_nozomi",
     "name": "石原希望",
     "kana": "いしはらのぞみ",
