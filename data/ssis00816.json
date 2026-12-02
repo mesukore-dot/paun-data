@@ -63,14 +63,14 @@
       "actressId": "mikami_yua",
       "name": "三上悠亜",
       "pageUrl": "https://wpmesucolle.wpx.jp/mikami_yua/",
-      "badge": "月間20位",
-      "badgeColor": "silver"
+      "badge": "月間53位",
+      "badgeColor": "gray"
     },
     {
       "actressId": "unpai",
       "name": "うんぱい",
       "pageUrl": "https://wpmesucolle.wpx.jp/unpai/",
-      "badge": "月間65位",
+      "badge": "月間100位",
       "badgeColor": "gray"
     },
     {
@@ -84,15 +84,15 @@
       "actressId": "kano_yura",
       "name": "kano_yura",
       "pageUrl": "./kano_yura/",
-      "badge": "月間75位",
-      "badgeColor": "gray"
+      "badge": "",
+      "badgeColor": ""
     },
     {
       "actressId": "koyoi_konan",
       "name": "小宵こなん",
       "pageUrl": "https://wpmesucolle.wpx.jp/koyoi_konan/",
-      "badge": "月間25位",
-      "badgeColor": "silver"
+      "badge": "月間87位",
+      "badgeColor": "gray"
     },
     {
       "actressId": "hongou_ai",
@@ -105,8 +105,8 @@
       "actressId": "miru",
       "name": "miru",
       "pageUrl": "./miru/",
-      "badge": "月間18位",
-      "badgeColor": "silver"
+      "badge": "月間63位",
+      "badgeColor": "gray"
     },
     {
       "actressId": "yamate_ria",

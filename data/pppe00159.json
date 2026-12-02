@@ -49,8 +49,8 @@
       "actressId": "mizuhara_misono",
       "name": "水原みその",
       "pageUrl": "https://wpmesucolle.wpx.jp/mizuhara_misono/",
-      "badge": "",
-      "badgeColor": ""
+      "badge": "月間24位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "yuumi_shion",
@@ -63,14 +63,14 @@
       "actressId": "yayoi_miduki",
       "name": "弥生みづき",
       "pageUrl": "https://wpmesucolle.wpx.jp/yayoi_miduki/",
-      "badge": "月間11位",
-      "badgeColor": "silver"
+      "badge": "月間7位",
+      "badgeColor": "gold"
     },
     {
       "actressId": "otsu_arisu",
       "name": "乙アリス",
       "pageUrl": "https://wpmesucolle.wpx.jp/otsu_arisu/",
-      "badge": "月間10位",
+      "badge": "月間8位",
       "badgeColor": "gold"
     }
   ]

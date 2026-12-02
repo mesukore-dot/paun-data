@@ -48,36 +48,36 @@
       "actressId": "kuramoto_sumire",
       "name": "倉本すみれ",
       "pageUrl": "https://wpmesucolle.wpx.jp/kuramoto_sumire/",
-      "badge": "月間8位",
-      "badgeColor": "gold"
+      "badge": "月間25位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "kururugi_aoi",
       "name": "kururugi_aoi",
       "pageUrl": "./kururugi_aoi/",
-      "badge": "月間94位",
-      "badgeColor": "gray"
+      "badge": "月間34位",
+      "badgeColor": "bronze"
     },
     {
       "actressId": "saitou_amiri",
       "name": "saitou_amiri",
       "pageUrl": "./saitou_amiri/",
-      "badge": "月間100位",
-      "badgeColor": "gray"
+      "badge": "",
+      "badgeColor": ""
     },
     {
       "actressId": "satsuki_ena",
       "name": "沙月恵奈",
       "pageUrl": "https://wpmesucolle.wpx.jp/satsuki_ena/",
-      "badge": "月間17位",
-      "badgeColor": "silver"
+      "badge": "月間3位",
+      "badgeColor": "gold"
     },
     {
       "actressId": "yayoi_miduki",
       "name": "弥生みづき",
       "pageUrl": "https://wpmesucolle.wpx.jp/yayoi_miduki/",
-      "badge": "月間11位",
-      "badgeColor": "silver"
+      "badge": "月間7位",
+      "badgeColor": "gold"
     }
   ]
 }
