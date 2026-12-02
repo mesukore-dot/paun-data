@@ -47,29 +47,29 @@
       "actressId": "kuramoto_sumire",
       "name": "倉本すみれ",
       "pageUrl": "https://wpmesucolle.wpx.jp/kuramoto_sumire/",
-      "badge": "月間8位",
-      "badgeColor": "gold"
+      "badge": "月間25位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "nanase_arisu",
       "name": "nanase_arisu",
       "pageUrl": "./nanase_arisu/",
-      "badge": "月間44位",
-      "badgeColor": "bronze"
+      "badge": "",
+      "badgeColor": ""
     },
     {
       "actressId": "matsumoto_ichika",
       "name": "松本いちか",
       "pageUrl": "https://wpmesucolle.wpx.jp/matsumoto_ichika/",
-      "badge": "月間2位",
+      "badge": "月間10位",
       "badgeColor": "gold"
     },
     {
       "actressId": "kitano_mina",
       "name": "北野未奈",
       "pageUrl": "https://wpmesucolle.wpx.jp/kitano_mina/",
-      "badge": "月間28位",
-      "badgeColor": "silver"
+      "badge": "月間32位",
+      "badgeColor": "bronze"
     },
     {
       "actressId": "misono_waka",
@@ -89,14 +89,14 @@
       "actressId": "yayoi_miduki",
       "name": "弥生みづき",
       "pageUrl": "https://wpmesucolle.wpx.jp/yayoi_miduki/",
-      "badge": "月間11位",
-      "badgeColor": "silver"
+      "badge": "月間7位",
+      "badgeColor": "gold"
     },
     {
       "actressId": "fujimori_riho",
       "name": "fujimori_riho",
       "pageUrl": "./fujimori_riho/",
-      "badge": "月間80位",
+      "badge": "月間57位",
       "badgeColor": "gray"
     }
   ]

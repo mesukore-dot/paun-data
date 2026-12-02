@@ -43,15 +43,15 @@
       "actressId": "otsu_arisu",
       "name": "乙アリス",
       "pageUrl": "https://wpmesucolle.wpx.jp/otsu_arisu/",
-      "badge": "月間10位",
+      "badge": "月間8位",
       "badgeColor": "gold"
     },
     {
       "actressId": "oshikawa_yuuri",
       "name": "oshikawa_yuuri",
       "pageUrl": "./oshikawa_yuuri/",
-      "badge": "",
-      "badgeColor": ""
+      "badge": "月間72位",
+      "badgeColor": "gray"
     }
   ]
 }

@@ -72,15 +72,15 @@
       "actressId": "aizawa_miyu",
       "name": "逢沢みゆ",
       "pageUrl": "https://wpmesucolle.wpx.jp/aizawa_miyu/",
-      "badge": "月間3位",
+      "badge": "月間9位",
       "badgeColor": "gold"
     },
     {
       "actressId": "nia",
       "name": "nia",
       "pageUrl": "./nia/",
-      "badge": "",
-      "badgeColor": ""
+      "badge": "月間19位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "toba_iku",
@@ -93,8 +93,8 @@
       "actressId": "kitaoka_karin",
       "name": "北岡果林",
       "pageUrl": "https://wpmesucolle.wpx.jp/kitaoka_karin/",
-      "badge": "月間7位",
-      "badgeColor": "gold"
+      "badge": "月間12位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "tanimura_nagisa",
@@ -114,8 +114,8 @@
       "actressId": "arimura_nozomi",
       "name": "arimura_nozomi",
       "pageUrl": "./arimura_nozomi/",
-      "badge": "",
-      "badgeColor": ""
+      "badge": "月間86位",
+      "badgeColor": "gray"
     },
     {
       "actressId": "hinata_yuna",
@@ -135,15 +135,15 @@
       "actressId": "hanamori_kaho",
       "name": "hanamori_kaho",
       "pageUrl": "./hanamori_kaho/",
-      "badge": "月間38位",
-      "badgeColor": "bronze"
+      "badge": "月間69位",
+      "badgeColor": "gray"
     },
     {
       "actressId": "yukimura_itsuki",
       "name": "幸村泉希",
       "pageUrl": "https://wpmesucolle.wpx.jp/yukimura_itsuki/",
-      "badge": "月間46位",
-      "badgeColor": "bronze"
+      "badge": "月間95位",
+      "badgeColor": "gray"
     },
     {
       "actressId": "shishido_riho",
@@ -184,7 +184,7 @@
       "actressId": "tsubaki_rika",
       "name": "椿りか",
       "pageUrl": "https://wpmesucolle.wpx.jp/tsubaki_rika/",
-      "badge": "月間45位",
+      "badge": "月間47位",
       "badgeColor": "bronze"
     },
     {
@@ -212,8 +212,8 @@
       "actressId": "mizuhara_misono",
       "name": "水原みその",
       "pageUrl": "https://wpmesucolle.wpx.jp/mizuhara_misono/",
-      "badge": "",
-      "badgeColor": ""
+      "badge": "月間24位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "honma_asami",
@@ -240,36 +240,36 @@
       "actressId": "nijimura_yumi",
       "name": "虹村ゆみ",
       "pageUrl": "https://wpmesucolle.wpx.jp/nijimura_yumi/",
-      "badge": "",
-      "badgeColor": ""
+      "badge": "月間29位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "arioka_miu",
       "name": "arioka_miu",
       "pageUrl": "./arioka_miu/",
-      "badge": "月間92位",
-      "badgeColor": "gray"
+      "badge": "月間28位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "haruna_noa",
       "name": "羽月乃蒼",
       "pageUrl": "https://wpmesucolle.wpx.jp/haruna_noa2",
-      "badge": "月間49位",
-      "badgeColor": "bronze"
+      "badge": "月間6位",
+      "badgeColor": "gold"
     },
     {
       "actressId": "yura_kana",
       "name": "yura_kana",
       "pageUrl": "./yura_kana/",
-      "badge": "月間86位",
-      "badgeColor": "gray"
+      "badge": "",
+      "badgeColor": ""
     },
     {
       "actressId": "tenma_yui",
       "name": "天馬ゆい",
       "pageUrl": "https://wpmesucolle.wpx.jp/tenma_yui/",
-      "badge": "月間9位",
-      "badgeColor": "gold"
+      "badge": "月間14位",
+      "badgeColor": "silver"
     },
     {
       "actressId": "misaki_oto",
