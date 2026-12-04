@@ -1,5 +1,10 @@
 [
   {
+    "actressId": "nia",
+    "badge": "月間19位",
+    "badgeColor": "silver"
+  },
+  {
     "actressId": "jinguji_nao",
     "badge": "月間66位",
     "badgeColor": "gray"
