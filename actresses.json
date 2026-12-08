@@ -1,5 +1,26 @@
 [
   {
+    "actressId": "yuzuha_akari",
+    "name": "柚晴あかり",
+    "kana": "ゆずはあかり",
+    "cup": "E",
+    "debutDate": "2026年12月30日",
+    "birthday": "-",
+    "birthplace": "-",
+    "bloodType": "-",
+    "threeSize": "T150 / B85 / W63 / H90",
+    "height": 150,
+    "bust": 85,
+    "hip": 90,
+    "status": "現役",
+    "hobby": "-",
+    "isNew": true,
+    "imgUrl": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/yuzuha_akari-profile.webp",
+    "pageUrl": "https://wpmesucolle.wpx.jp/yuzuha_akari/",
+    "badge": "",
+    "badgeColor": ""
+  },
+  {
     "actressId": "yokoyama_rinon",
     "name": "横山りのん",
     "kana": "よこやまりのん",
