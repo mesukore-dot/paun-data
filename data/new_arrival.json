@@ -4217,6 +4217,7 @@
     "isReserve": false,
     "tags": [
       "seifuku",
+      "seifuku_SP",
       "sukumizu",
       "kyonyu"
     ],
@@ -4225,9 +4226,23 @@
     "actressId": "hayasaka_kanon",
     "package_file": "",
     "thumbnail1Url": "",
-    "thumbnail2Url": "",
-    "gif1Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/08/hayasaka_kanon-snos00367-GIF_20260825_082623_414.gif",
-    "gif2Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/08/hayasaka_kanon-snos00367-GIF_20260825_082741_639.gif"
+    "thumbnail2Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-8.gif",
+    "number": "snos00367",
+    "volume": "148分",
+    "maker": "エスワン ナンバーワンスタイル",
+    "label": "S1 NO.1 STYLE",
+    "gif1Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-1.gif",
+    "gif2Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-2.gif",
+    "gif3Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-3.gif",
+    "gif4Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-4.gif",
+    "gif5Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-5.gif",
+    "gif6Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-6.gif",
+    "gif7Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-7.gif",
+    "gif8Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-8.gif",
+    "gif9Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-9.gif",
+    "gif10Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-10.gif",
+    "gif11Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-11.gif",
+    "gif12Url": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/hayasaka_kanon-snos00367-12.gif"
   },
   {
     "title": "報道特番『真実の記録』女子アナの最前線を走り続ける理由～全国ネットでガチ絶頂放送事故～【認知阻害】 木下ひまり（品番: dsod00049）",
@@ -5504,6 +5519,7 @@
     "isReserve": false,
     "tags": [
       "seifuku",
+      "bloomers",
       "bloomers_SP",
       "nurse",
       "kyonyu",
