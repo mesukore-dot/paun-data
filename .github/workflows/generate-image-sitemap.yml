@@ -237,25 +237,7 @@ jobs:
                   file_name = f"{tag_name}_tag.json"
                   file_path = os.path.join(genre_dir, file_name)
                   with open(file_path, 'w', encoding='utf-8') as f: json.dump(random_sampled_items, f, ensure_ascii=False, indent=2)
-    
-              # 8. 画像サイトマップの自動生成
-              xml_lines = []
-              xml_lines.append('<?xml version="1.0" encoding="UTF-8"?>')
-              xml_lines.append('<urlset xmlns="http://sitemaps.org" xmlns:image="http://google.com">')
-              for slug in actresses_map.keys():
-                  xml_lines.append('  <url>')
-                  xml_lines.append(f'    <loc>{site_url}{slug}</loc>')
-                  for e in actresses_map[slug]:
-                      video_data = e["data"]
-                      for k in sorted(video_data.keys()):
-                          if k.startswith('gif') and k.endswith('Url') and video_data[k]:
-                              xml_lines.append('    <image:image>')
-                              xml_lines.append(f'      <image:loc>{video_data[k]}</image:loc>')
-                              xml_lines.append('    </image:image>')
-                  xml_lines.append('  </url>')
-              xml_lines.append('</urlset>')
-              final_xml = '\n'.join(xml_lines).replace('\\"', '"')
-              with open(os.path.join(os.getcwd(), 'sitemap-images.xml'), 'w', encoding='utf-8') as f: f.write(final_xml)
+
           EOF
           python script.py
 
@@ -263,5 +245,5 @@ jobs:
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add "$GITHUB_WORKSPACE/sitemap-images.xml" data/*.json data/genre/*.json actresses.json || true
+          git add data/*.json data/genre/*.json actresses.json || true
           git diff --quiet && git diff --staged --quiet || (git commit -m '🤖 品番別JSONの複数女優・正しいURL・badgeColor対応完了' && git push origin HEAD:main)
