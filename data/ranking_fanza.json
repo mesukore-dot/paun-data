@@ -1,5 +1,10 @@
 [
   {
+    "actressId": "ozaki_erika",
+    "badge": "月間1位",
+    "badgeColor": "gold"
+  },
+  {
     "actressId": "nia",
     "badge": "月間19位",
     "badgeColor": "silver"
