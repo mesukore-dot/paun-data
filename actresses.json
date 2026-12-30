@@ -1,5 +1,26 @@
 [
   {
+    "actressId": "ozaki_erika",
+    "name": "尾崎えりか",
+    "kana": "おざきえりか",
+    "cup": "C",
+    "debutDate": "2021年8月7日",
+    "birthday": "2000年3月30日",
+    "birthplace": "-",
+    "bloodType": "-",
+    "threeSize": "T160 / B84 / W56 / H88",
+    "height": 160,
+    "bust": 84,
+    "hip": 88,
+    "status": "現役",
+    "hobby": "-",
+    "isNew": false,
+    "imgUrl": "https://wpmesucolle.wpx.jp/wp-content/uploads/2026/12/ozaki_erika-profile.webp",
+    "pageUrl": "https://wpmesucolle.wpx.jp/ozaki_erika/",
+    "badge": "",
+    "badgeColor": ""
+  },
+  {
     "actressId": "kisaragi_miyu",
     "name": "如月美結",
     "kana": "きさらぎみゆ",
